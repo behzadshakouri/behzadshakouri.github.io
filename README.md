@@ -100,8 +100,8 @@ Public name checks support the spellings Shahid Kazemi
 ([JICA dam inventory](https://openjicareport.jica.go.jp/pdf/12252292.pdf)) and
 Khodaafarin ([engineering project listing](https://pooyab.ir/en/in-progress-and-completed-projects/)).
 These sources establish place names, not the owner's participation or work-package areas.
-The CV's “Hajirchai” may refer to Hajilarchay near Varzaghan, but the identity
-is unconfirmed; the website retains the CV spelling. Project areas describe
+The owner confirmed that the CV’s “Hajirchai” refers to Hajilarchay near
+Varzaghan, East Azerbaijan; the website uses that name. Project areas describe
 the owner's listed assignments, not necessarily the full irrigation networks.
 
 ### Journal selection
