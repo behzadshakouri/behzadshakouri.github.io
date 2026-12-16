@@ -39,6 +39,9 @@ citations, and licensing.
 
 - Responsive layout with research, software, videos, biography, and contact sections.
 - Dedicated project pages for OpenHydroTwin, ASM1 surrogates, and earth-dam modeling.
+- Three featured homepage papers, a separate Research page with all seven selected
+  journal articles and topic filters, and a short News & Talks section.
+- A downloadable three-page selected public CV, without private application details.
 - Original SVG project illustrations and an interactive watershed visualization.
 - Keyboard-accessible navigation and support for reduced-motion preferences.
 - Local images and plain HTML, CSS, and JavaScript; no build step or package installation.
@@ -67,6 +70,9 @@ Open [http://127.0.0.1:4173](http://127.0.0.1:4173). You can also open
 | `assets/` | Profile photo, video thumbnails, favicon, and social-preview artwork |
 | `projects/` | Project narratives, contributions, illustrations, and original sources |
 | `projects.css` | Project-page layouts and illustration styling |
+| `research.html` | Seven selected journal papers, research themes, filters, and theory manual |
+| `assets/behzad-shakouri-cv.pdf` | Downloadable selected public CV |
+| `scripts/build_public_cv.py` | Regenerates the CV from public website content |
 | `.nojekyll` | Publishes the static files without Jekyll processing |
 
 ### Updating the live site
@@ -97,6 +103,22 @@ and video thumbnails come from my existing public profile and channel materials.
 
 The project illustrations are original inline SVG artwork. They explain the
 modeling themes and do not represent measured data or computed research results.
+
+### Public CV and updates
+
+The public CV is a selected record, not a copy of the private application CV.
+It draws on `index.html` and `research.html`, includes public profile links,
+and omits personal phone numbers, reference details, and licensing identifiers.
+Regenerate it after updating the source content:
+
+```sh
+python3 scripts/build_public_cv.py
+```
+
+The generator requires ReportLab and Beautiful Soup. It uses DejaVu Sans when
+available and otherwise falls back to Helvetica. Review the PDF before publishing.
+News & Talks dates indicate the year of the presentation, journal citation, or
+resource; they are not claimed as exact announcement dates.
 
 ### Career and project names
 
