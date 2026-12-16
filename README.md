@@ -1,53 +1,86 @@
-# Behzad Shakouri — personal portfolio
+# Behzad Shakouri
 
-A lightweight, responsive personal website for GitHub Pages. Plain HTML, CSS, and JavaScript; no build step or package installation required.
+### Water Systems · Modeling · AI
 
-## Preview locally
+[![Website](https://img.shields.io/badge/Website-Live-2c746b)](https://behzadshakouri.github.io/)
+[![Hosting](https://img.shields.io/badge/Hosting-GitHub_Pages-203b3c?logo=github)](https://github.com/behzadshakouri/behzadshakouri.github.io/deployments)
+[![Built with](https://img.shields.io/badge/Built_with-HTML_%C2%B7_CSS_%C2%B7_JavaScript-64716b)](#development)
 
-From this folder:
+[Visit the portfolio](https://behzadshakouri.github.io/) · [Publications](https://scholar.google.com/citations?user=0lTtuMoAAAAJ&hl=en) · [YouTube](https://www.youtube.com/@behzadshakouri) · [LinkedIn](https://www.linkedin.com/in/behzad-shakouri-a18967162)
+
+[![Behzad Shakouri — Complex systems. Clearer insight.](assets/social-cover.png)](https://behzadshakouri.github.io/)
+
+## About
+
+The source for my personal research and software portfolio. I’m a Postdoctoral
+Research Associate at The Catholic University of America, working across
+water-resources engineering, scientific computing, numerical simulation, and
+artificial intelligence.
+
+The portfolio brings together selected research, scientific software, and video
+explainers on hydrologic and hydraulic modeling, digital twins, machine-learning
+surrogates, and earth dams.
+
+## Explore my work
+
+| Area | Selected repositories |
+|---|---|
+| Watershed modeling & GIS | [GIStoOHQ](https://github.com/behzadshakouri/GIStoOHQ) — GIS-derived model preparation for OpenHydroQual and HEC-HMS |
+| Hydrology & machine learning | [HydroPINN](https://github.com/behzadshakouri/HydroPINN) — neural, conceptual, and physics-informed rainfall–runoff models |
+| Dams & uncertainty | [EarthDam-FLAC2D-SoftComputing](https://github.com/behzadshakouri/EarthDam-FLAC2D-SoftComputing) · [Dam Model FLAC2D Runner](https://github.com/behzadshakouri/Dam_Model_FLAC2D_Runner) |
+| Rainfall & slope stability | [OHQ-Slope](https://github.com/behzadshakouri/OHQ-Slope) — rainfall-driven slope stability and uncertainty analysis |
+| Wastewater surrogates | [FFN_Wrapper](https://github.com/behzadshakouri/FFN_Wrapper) · [LSTM_Wrapper](https://github.com/behzadshakouri/LSTM_Wrapper) · [LSTM_py](https://github.com/behzadshakouri/LSTM_py) |
+| Research tools | [PaperForge](https://github.com/behzadshakouri/PaperForge) — bibliographic metadata extraction and reference-library workflows |
+
+See the individual repositories for their requirements, validation status,
+citations, and licensing.
+
+## Website features
+
+- Responsive layout with research, software, videos, biography, and contact sections.
+- Original SVG project illustrations and an interactive watershed visualization.
+- Keyboard-accessible navigation and support for reduced-motion preferences.
+- Local images and plain HTML, CSS, and JavaScript; no build step or package installation.
+- Automatic publishing through GitHub Pages when changes reach `main`.
+
+The rainfall visualization is illustrative, not a calibrated hydrologic model
+or a scientific result. Its animation pauses when offscreen.
+
+## Development
 
 ```sh
+git clone https://github.com/behzadshakouri/behzadshakouri.github.io.git
+cd behzadshakouri.github.io
 python3 -m http.server 4173 --bind 127.0.0.1
 ```
 
-Open http://127.0.0.1:4173 in a browser. You can also open `index.html` directly.
+Open [http://127.0.0.1:4173](http://127.0.0.1:4173). You can also open
+`index.html` directly without starting a server.
 
-## Edit the site
+| File | Purpose |
+|---|---|
+| `index.html` | Biography, selected work, publications, video links, and page metadata |
+| `styles.css` | Colors, typography, and responsive layout |
+| `script.js` | Mobile navigation and illustrative watershed animation |
+| `assets/` | Profile photo, video thumbnails, favicon, and social-preview artwork |
+| `.nojekyll` | Publishes the static files without Jekyll processing |
 
-- `index.html`: biography, project descriptions, publication links, and video links.
-- `styles.css`: colors, typography, and responsive layout.
-- `script.js`: mobile navigation and the illustrative watershed visualization.
-- `assets/`: profile photo, video thumbnails, and icons.
+### Updating the live site
 
-The rainfall visualization is decorative and illustrative, not a calibrated hydrologic model or scientific result. It respects reduced-motion preferences and pauses when offscreen.
+Edit the relevant files, preview the changes, then commit and push to `main`.
+GitHub Pages publishes from the repository root. Follow the deployment in
+[Actions](https://github.com/behzadshakouri/behzadshakouri.github.io/actions).
 
-## Publish on GitHub Pages
+## Profiles & resources
 
-1. Create the public repository `behzadshakouri/behzadshakouri.github.io`.
-2. Commit and push the contents of this folder to its `main` branch.
-3. In repository **Settings → Pages**, select **Deploy from a branch**, then **main** and **/(root)**, and save.
-4. The site will be available at https://behzadshakouri.github.io/ after deployment finishes.
+[Google Scholar](https://scholar.google.com/citations?user=0lTtuMoAAAAJ&hl=en) ·
+[ORCID](https://orcid.org/0000-0003-1107-0285) ·
+[ResearchGate](https://www.researchgate.net/profile/Behzad-Shakouri) ·
+[LinkedIn](https://www.linkedin.com/in/behzad-shakouri-a18967162) ·
+[YouTube](https://www.youtube.com/@behzadshakouri)
 
-The portfolio repository is `behzadshakouri/behzadshakouri.github.io`. GitHub Pages publishes the `main` branch from the repository root. Future changes pushed to `main` automatically trigger a new deployment.
-
-## Content and assets
-
-First draft assembled December 16, 2026 from:
-
-- [GitHub profile](https://github.com/behzadshakouri): professional identity and public software repositories.
-- [ResearchGate profile](https://www.researchgate.net/profile/Behzad-Shakouri): affiliation, biography, and research topics.
-- [Google Scholar](https://scholar.google.com/citations?user=0lTtuMoAAAAJ&hl=en): publication destination.
-- [ORCID](https://orcid.org/0000-0003-1107-0285) and [LinkedIn](https://www.linkedin.com/in/behzad-shakouri-a18967162): professional links.
-- Existing local YouTube channel setup and video publication screenshots: channel identity and the two video URLs.
-- Existing local video assets: `digital-twin-video.jpg` and `dam-video.jpg`.
-- Public GitHub avatar: `behzad.jpg`.
-- Original SVG/CSS/canvas artwork for the project cards and watershed visualization.
-
-Selected publications link to their DOI landing pages. No citation counts, unverified performance metrics, or unpublished manuscripts are presented as published findings. The OpenHydroTwin framework links to its shared upstream repository and the AGU presentation; the page does not claim sole authorship.
-
-YouTube links verified against the public channel's video list:
-
-- https://www.youtube.com/watch?v=zoTlHLOSWgg
-- https://www.youtube.com/watch?v=bE2Jw2wDikY
-
-Contact currently uses LinkedIn. Add a preferred public email and a current CV if desired. `assets/social-cover.png` provides a raster social-preview image; its editable SVG source is included alongside it.
+The biography and research topics draw on my public professional profiles.
+Publication links point to DOI records, and featured videos link to my YouTube
+channel. The OpenHydroTwin project links to its shared upstream repository and
+AGU presentation. Project artwork is original SVG/canvas work; the portrait and
+video thumbnails come from my existing public profile and channel materials.
