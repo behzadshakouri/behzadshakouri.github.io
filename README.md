@@ -42,6 +42,8 @@ citations, and licensing.
 - Three featured homepage papers, a separate Research page with all seven selected
   journal articles and topic filters, and a short News & Talks section.
 - A downloadable three-page selected public CV, without private application details.
+- An Around the Web profile area, using direct links from the owner's YouTube
+  channel, plus a first-impoundment video link on the homepage and dam project page.
 - Original SVG project illustrations and an interactive watershed visualization.
 - Keyboard-accessible navigation and support for reduced-motion preferences.
 - Local images and plain HTML, CSS, and JavaScript; no build step or package installation.
@@ -100,6 +102,13 @@ Publication links point to DOI records, and featured videos link to my YouTube
 channel. The OpenHydroTwin project links to its shared upstream repository and
 AGU presentation. The homepage watershed is original canvas work; the portrait
 and video thumbnails come from my existing public profile and channel materials.
+
+Additional researcher-profile, research-group, and software links were taken
+from the owner's [YouTube channel profile](https://www.youtube.com/@behzadshakouri/about).
+The site uses direct destinations, not YouTube tracking redirects. SciProfiles
+and Loop appear under the optional expanded researcher-profile list.
+The first-impoundment series links to the channel's
+[Episode 1](https://www.youtube.com/watch?v=nMjE9Y_AR5c).
 
 The project illustrations are original inline SVG artwork. They explain the
 modeling themes and do not represent measured data or computed research results.
