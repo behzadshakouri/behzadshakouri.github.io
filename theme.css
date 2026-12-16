@@ -94,6 +94,11 @@
 .career-timeline{list-style:none;margin:0;padding:0 0 0 24px;border-left:1px solid #a5becd}
 .career-timeline li{position:relative;margin-bottom:28px}
 .career-timeline li:last-child{margin-bottom:0}
+.education-block{padding-top:35px;margin-top:40px;border-top:1px solid #c7d6de}
+.education-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin:18px 0 0}
+.education-grid dt{font-size:14px;font-weight:600;margin-bottom:8px}
+.education-grid dd{margin:0;color:#536b7d;font-size:12px;line-height:1.8}
+@media(max-width:600px){.education-grid{grid-template-columns:1fr;gap:22px}}
 .career-timeline li::before{content:"";position:absolute;left:-29px;top:4px;width:8px;height:8px;border-radius:50%;background:#277d87;box-shadow:0 0 0 4px #e6eff4}
 .career-timeline .career-date{font:8px/1.8 var(--mono);color:#8b5637;letter-spacing:.7px;margin-bottom:5px}
 .career-timeline h4{font-size:14px;font-weight:600;line-height:1.6;margin:0 0 3px}

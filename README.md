@@ -92,6 +92,18 @@ channel. The OpenHydroTwin project links to its shared upstream repository and
 AGU presentation. Project artwork is original SVG/canvas work; the portrait and
 video thumbnails come from my existing public profile and channel materials.
 
+### Career and project names
+
+Urmia doctoral research (2017–2023), the continuing affiliation, graduate
+advising, and education dates are based on the owner's academic CV.
+Public name checks support the spellings Shahid Kazemi
+([JICA dam inventory](https://openjicareport.jica.go.jp/pdf/12252292.pdf)) and
+Khodaafarin ([engineering project listing](https://pooyab.ir/en/in-progress-and-completed-projects/)).
+These sources establish place names, not the owner's participation or work-package areas.
+The CV's “Hajirchai” may refer to Hajilarchay near Varzaghan, but the identity
+is unconfirmed; the website retains the CV spelling. Project areas describe
+the owner's listed assignments, not necessarily the full irrigation networks.
+
 ### Journal selection
 
 The research section features seven journal articles: six using their 2026
