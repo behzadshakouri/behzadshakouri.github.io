@@ -81,6 +81,12 @@ GitHub Pages publishes from the repository root. Follow the deployment in
 [YouTube](https://www.youtube.com/@behzadshakouri)
 
 The biography and research topics draw on my public professional profiles.
+The expanded career timeline, engineering experience, graduate research advising,
+and research themes draw on the academic CV and research/teaching statements
+supplied by the site owner in December 2026. Future directions are labeled as
+questions, and teaching interests are distinguished from past teaching appointments.
+The original application documents, personal contact details, reference lists,
+and licensing identifiers are not distributed with this repository.
 Publication links point to DOI records, and featured videos link to my YouTube
 channel. The OpenHydroTwin project links to its shared upstream repository and
 AGU presentation. Project artwork is original SVG/canvas work; the portrait and
