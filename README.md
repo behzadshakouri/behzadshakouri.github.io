@@ -88,12 +88,15 @@ video thumbnails come from my existing public profile and channel materials.
 
 ### Journal selection
 
-The research section features six journal articles using their 2026 citation
-years, verified against publisher and Crossref records on December 16, 2026.
+The research section features seven journal articles: six using their 2026
+citation years and the 2023 Computers and Geotechnics first-impoundment paper,
+verified against publisher and Crossref records on December 16, 2026.
 The 2025 strings in the ASM1 and Ain Shams article DOIs do not replace the
 journal citation year. The associated Ain Shams corrigendum is linked beside
 the original article; it is not counted as an additional research paper.
-Earlier 2023 work remains accessible beneath the recent selection.
+The 2023 paper is a full entry and appears in the dams and uncertainty filter.
+The coauthored 2025 OpenHydroQual theory manual is presented separately as a
+technical resource, not counted as a journal article.
 
 Title, authorship, journal, and date records:
 
@@ -103,3 +106,5 @@ Title, authorship, journal, and date records:
 - [Urban water consumption](https://doi.org/10.1038/s41598-026-74028-y)
 - [Transient seepage and stability](https://doi.org/10.1016/j.asej.2025.103825) · [Corrigendum](https://doi.org/10.1016/j.asej.2025.103872)
 - [Rapid-drawdown scenarios](https://doi.org/10.1007/s42452-026-09633-7)
+- [Earth-dam first impoundment and soft computing](https://doi.org/10.1016/j.compgeo.2023.105814)
+- [OpenHydroQual: Theory and Equations Manual (2025)](https://openhydroqual.com/wp-content/UsersManual/OpenHydroQual_User_s_Manual.pdf)
