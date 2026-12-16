@@ -71,8 +71,10 @@ story = [
     para(link('behzadshakouri.github.io', 'https://behzadshakouri.github.io/') + ' | '
          + link(home.select_one('.contact-email')['href'].removeprefix('mailto:'),
                 home.select_one('.contact-email')['href']) + ' | '
-         + link('LinkedIn', 'https://www.linkedin.com/in/behzad-shakouri-a18967162'), 'small'),
-    para(link('ORCID: 0000-0003-1107-0285', 'https://orcid.org/0000-0003-1107-0285'), 'small'),
+         + link(home.select_one('.contact-secondary-email')['href'].removeprefix('mailto:'),
+                home.select_one('.contact-secondary-email')['href']), 'small'),
+    para(link('LinkedIn', 'https://www.linkedin.com/in/behzad-shakouri-a18967162') + ' | '
+         + link('ORCID: 0000-0003-1107-0285', 'https://orcid.org/0000-0003-1107-0285'), 'small'),
     section('Research profile'),
     plain('Civil and water resources engineer and Postdoctoral Research Associate at The Catholic University of America. Research connects hydraulic infrastructure, process-based modeling, numerical simulation, uncertainty analysis, and machine learning.'),
     plain('Co-developer of OpenHydroQual, with contributions in model development and C++ solver export. Current interests include stormwater digital twins, Bayesian data assimilation, and AI emulators for water systems.'),
