@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Feedforward and LSTM neural networks trained on process-model simulations to emulate activated-sludge dynamics.">
+  <meta name="theme-color" content="#faf8f4">
+  <title>ASM1 Surrogates · Behzad Shakouri</title>
+  <link rel="canonical" href="https://behzadshakouri.github.io/projects/asm1-surrogates.html">
+  <meta property="og:title" content="ASM1 Surrogates · Behzad Shakouri">
+  <meta property="og:description" content="Feedforward and LSTM neural networks trained on process-model simulations to emulate activated-sludge dynamics.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://behzadshakouri.github.io/projects/asm1-surrogates.html">
+  <meta property="og:image" content="https://behzadshakouri.github.io/assets/social-cover.png">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../theme.css">
+  <link rel="stylesheet" href="../projects.css">
+  <script src="../script.js" defer></script>
+</head>
+<body class="project-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="header">
+    <a class="identity" href="../index.html" aria-label="Behzad Shakouri, home"><span class="monogram" aria-hidden="true">bs<span>.</span></span><span>Behzad Shakouri</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">☰</span></button>
+    <nav id="navigation" aria-label="Main navigation"><a href="../index.html#work">Work</a><a href="../index.html#research">Research</a><a href="../index.html#videos">Videos</a><a href="../index.html#about">About</a><a class="nav-contact" href="../index.html#contact">Let’s connect <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main id="main" class="wrap">
+    <a class="project-breadcrumb" href="../index.html#work">← All selected work</a>
+    <div class="project-hero">
+      <div><p class="eyebrow section-number">WASTEWATER · MACHINE LEARNING</p><h1>Learn the dynamics.<br><em>Explore more scenarios.</em></h1><p class="project-deck">Mechanistic wastewater models describe complex biological processes. Neural-network surrogates can approximate their responses so that more scenarios can be explored with less computation.</p></div>
+      <dl class="project-meta"><div><dt>My focus</dt><dd>First-author research on feedforward and LSTM surrogates for ASM1; associated Python modeling workflows.</dd></div><div><dt>Methods & tools</dt><dd>Python · FFN · LSTM · OpenHydroQual</dd></div></dl>
+    </div>
+    <figure class="project-illustration"><div class="project-art neural-art" aria-hidden="true"><span class="art-kicker">LEARN THE DYNAMICS</span><svg viewBox="0 0 380 210" fill="none"><g stroke="#7d9ea3" opacity=".48"><path d="M63 67L153 48 237 78 320 102M63 106L153 48 237 134 320 102M63 145L153 48M63 67L153 105 237 78M63 106L153 105 237 134M63 145L153 105 237 78M63 67L153 162 237 134M63 106L153 162 237 78M63 145L153 162 237 134 320 102"/></g><g fill="#e0eded" stroke="#598b93" stroke-width="1.5"><circle cx="63" cy="67" r="8"/><circle cx="63" cy="106" r="8"/><circle cx="63" cy="145" r="8"/><circle cx="153" cy="48" r="8"/><circle cx="153" cy="105" r="8"/><circle cx="153" cy="162" r="8"/><circle cx="237" cy="78" r="8"/><circle cx="237" cy="134" r="8"/></g><circle cx="320" cy="102" r="11" fill="#cf9753"/><path d="M38 194H342" stroke="#aec6c9"/><path d="M47 184C80 184 88 154 112 163S157 190 182 172S203 148 232 166S280 183 330 155" stroke="#527f8a" stroke-width="2"/></svg><span class="art-foot">PROCESS MODEL → AI SURROGATE</span></div><figcaption>Illustration of the project’s modeling approach.</figcaption></figure>
+    <div class="project-content">
+      <div class="project-story"><section><h2>The question</h2><p>Activated-sludge simulations represent interacting biological and chemical processes. Repeatedly solving the full process model can be expensive when exploring many operating conditions. Can a neural network reproduce the important dynamics while reducing the cost of prediction?</p></section>
+<section><h2>My contribution</h2><p>As first author, I investigated feedforward networks with time-lagged inputs and LSTM networks for emulating ASM1 responses. The associated Python repository provides hyperparameter-search, training, and prediction scripts for LSTM modeling.</p></section>
+<section><h2>From process model to surrogate</h2><ol><li>Generate varied influent scenarios and run the mechanistic model.</li><li>Use the simulated input–output records to train neural networks.</li><li>Compare surrogate predictions with process-model outputs on separate testing data.</li><li>Examine the trade-offs between computational cost and predictive fidelity for different constituents.</li></ol></section>
+<section><h2>What the results show</h2><p>The paper evaluates how FFN and LSTM surrogates reproduce process-model responses across multiple effluent constituents, including the timing and magnitude of ammonia dynamics.</p><p>Agreement with a mechanistic model is the scope of this demonstration. Using the surrogate for plant operation would require evaluation against relevant observations and operating conditions beyond the simulation-based training set.</p></section></div>
+      <aside class="project-sidebar" aria-labelledby="resources-title"><p class="eyebrow">CONTINUE EXPLORING</p><h2 id="resources-title">Research, code<br>& context.</h2><p>Follow the work through its original sources and supporting software.</p><a class="project-resource" href="https://doi.org/10.1016/j.jwpe.2025.109246" target="_blank" rel="noopener noreferrer">Read the journal article <b aria-hidden="true">↗</b><span>Journal of Water Process Engineering · 2026</span></a><a class="project-resource" href="https://github.com/behzadshakouri/LSTM_py" target="_blank" rel="noopener noreferrer">Explore the LSTM scripts <b aria-hidden="true">↗</b><span>Python · search, train, predict</span></a><a class="project-resource" href="https://github.com/behzadshakouri/LSTM_Wrapper" target="_blank" rel="noopener noreferrer">C++ LSTM wrapper <b aria-hidden="true">↗</b><span>Related software</span></a><a class="project-resource" href="https://github.com/behzadshakouri/FFN_Wrapper" target="_blank" rel="noopener noreferrer">C++ feedforward wrapper <b aria-hidden="true">↗</b><span>Related software</span></a></aside>
+    </div>
+    <nav class="project-next" aria-label="More projects"><a href="../index.html#work">← Back to selected work</a><a href="earth-dam-modeling.html">Next: Earth-dam modeling →</a></nav>
+  </main>
+  <footer class="footer wrap"><a class="identity" href="../index.html"><span class="monogram" aria-hidden="true">bs<span>.</span></span><span>Behzad Shakouri</span></a><p>Water Systems · Modeling · AI</p><a href="https://github.com/behzadshakouri" target="_blank" rel="noopener noreferrer">GitHub ↗</a><span class="copyright">© <span id="year">2026</span></span></footer>
+</body>
+</html>
+

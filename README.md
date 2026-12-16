@@ -38,6 +38,7 @@ citations, and licensing.
 ## Website features
 
 - Responsive layout with research, software, videos, biography, and contact sections.
+- Dedicated project pages for OpenHydroTwin, ASM1 surrogates, and earth-dam modeling.
 - Original SVG project illustrations and an interactive watershed visualization.
 - Keyboard-accessible navigation and support for reduced-motion preferences.
 - Local images and plain HTML, CSS, and JavaScript; no build step or package installation.
@@ -64,6 +65,8 @@ Open [http://127.0.0.1:4173](http://127.0.0.1:4173). You can also open
 | `theme.css` | Navy, teal, and copper palette and journal-publication styling |
 | `script.js` | Mobile navigation and illustrative watershed animation |
 | `assets/` | Profile photo, video thumbnails, favicon, and social-preview artwork |
+| `projects/` | Project narratives, contributions, illustrations, and original sources |
+| `projects.css` | Project-page layouts and illustration styling |
 | `.nojekyll` | Publishes the static files without Jekyll processing |
 
 ### Updating the live site
@@ -89,8 +92,11 @@ The original application documents, personal contact details, reference lists,
 and licensing identifiers are not distributed with this repository.
 Publication links point to DOI records, and featured videos link to my YouTube
 channel. The OpenHydroTwin project links to its shared upstream repository and
-AGU presentation. Project artwork is original SVG/canvas work; the portrait and
-video thumbnails come from my existing public profile and channel materials.
+AGU presentation. The homepage watershed is original canvas work; the portrait
+and video thumbnails come from my existing public profile and channel materials.
+
+The project illustrations are original inline SVG artwork. They explain the
+modeling themes and do not represent measured data or computed research results.
 
 ### Career and project names
 

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Stormwater digital twins connecting OpenHydroQual models, observations, calibration, and forecasting.">
+  <meta name="theme-color" content="#faf8f4">
+  <title>OpenHydroTwin · Behzad Shakouri</title>
+  <link rel="canonical" href="https://behzadshakouri.github.io/projects/openhydrotwin.html">
+  <meta property="og:title" content="OpenHydroTwin · Behzad Shakouri">
+  <meta property="og:description" content="Stormwater digital twins connecting OpenHydroQual models, observations, calibration, and forecasting.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://behzadshakouri.github.io/projects/openhydrotwin.html">
+  <meta property="og:image" content="https://behzadshakouri.github.io/assets/social-cover.png">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../theme.css">
+  <link rel="stylesheet" href="../projects.css">
+  <script src="../script.js" defer></script>
+</head>
+<body class="project-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="header">
+    <a class="identity" href="../index.html" aria-label="Behzad Shakouri, home"><span class="monogram" aria-hidden="true">bs<span>.</span></span><span>Behzad Shakouri</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">☰</span></button>
+    <nav id="navigation" aria-label="Main navigation"><a href="../index.html#work">Work</a><a href="../index.html#research">Research</a><a href="../index.html#videos">Videos</a><a href="../index.html#about">About</a><a class="nav-contact" href="../index.html#contact">Let’s connect <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main id="main" class="wrap">
+    <a class="project-breadcrumb" href="../index.html#work">← All selected work</a>
+    <div class="project-hero">
+      <div><p class="eyebrow section-number">STORMWATER · DIGITAL TWINS</p><h1>Keep the model connected<br>to <em>the changing system.</em></h1><p class="project-deck">Stormwater infrastructure changes between storms. My research explores how observations and process-based models can work together to track those changes and support better forecasts.</p></div>
+      <dl class="project-meta"><div><dt>My focus</dt><dd>Research and development of stormwater modeling, observation integration, and data-assimilation workflows.</dd></div><div><dt>Methods & tools</dt><dd>OpenHydroQual · C++ · Bayesian assimilation</dd></div></dl>
+    </div>
+    <figure class="project-illustration"><div class="project-art twin-art" aria-hidden="true"><span class="art-kicker">SENSE → SIMULATE → UPDATE</span><svg viewBox="0 0 380 210" fill="none"><defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#b7c8bd" opacity=".5"/></pattern></defs><rect width="380" height="210" fill="url(#dots)"/><path d="M34 122H346V177H34Z" fill="#c2cbb7"/><path d="M34 96H346V122H34Z" fill="#a0bba4"/><path d="M34 75H346V96H34Z" fill="#d1ded1"/><path d="M34 66H346V75H34Z" fill="#76acb2"/><path d="M62 45V110M188 35V150M309 48V108" stroke="#437c79" stroke-width="1.5" stroke-dasharray="3 4"/><circle cx="62" cy="45" r="6" fill="#d9a25e" stroke="#fcfaf4" stroke-width="3"/><circle cx="188" cy="35" r="6" fill="#d9a25e" stroke="#fcfaf4" stroke-width="3"/><circle cx="309" cy="48" r="6" fill="#d9a25e" stroke="#fcfaf4" stroke-width="3"/><path d="M57 183C89 159 103 195 134 175S174 155 200 167S247 192 280 169S309 151 332 161" stroke="#427d78" stroke-width="2"/><path d="M57 188C89 164 103 190 134 180S174 151 200 171S247 186 280 173S309 156 332 165" stroke="#8faaa2" stroke-dasharray="4 4"/></svg><span class="art-foot">PHYSICS + OBSERVATIONS</span></div><figcaption>Illustration of the project’s modeling approach.</figcaption></figure>
+    <div class="project-content">
+      <div class="project-story"><section><h2>The question</h2><p>A stormwater model built once can drift away from the system it represents. Infiltration capacity may change, sensors may become unavailable, and each new storm brings different conditions. How can a model use incoming observations while preserving a physically meaningful description of the infrastructure?</p></section>
+<section><h2>My contribution</h2><p>I work on connecting hydrologic and hydraulic models with observations, Bayesian data assimilation, and AI emulators. This builds on my OpenHydroQual contributions in model development and C++ solver export, within a shared research and software effort.</p></section>
+<section><h2>How the workflow connects</h2><ol><li>Represent storage, infiltration, and flow using a process-based model.</li><li>Bring observations and weather forcing into the simulation workflow.</li><li>Update model parameters and retain state snapshots between cycles.</li><li>Generate current-state estimates and forecasts, with uncertainty where supported by the configured workflow.</li></ol></section>
+<section><h2>What the framework enables</h2><p>The shared software brings simulation, observations, calibration, and browser-based visualization into a continuing workflow. My research explainer considers one practical question: can a digital twin reveal hidden clogging beneath the surface?</p><p>Detectability and forecast skill depend on the observations, model structure, and application. The architecture alone does not establish field performance.</p></section></div>
+      <aside class="project-sidebar" aria-labelledby="resources-title"><p class="eyebrow">CONTINUE EXPLORING</p><h2 id="resources-title">Research, code<br>& context.</h2><p>Follow the work through its original sources and supporting software.</p><a class="project-resource" href="https://github.com/ArashMassoudieh/OHTwin" target="_blank" rel="noopener noreferrer">Explore the shared framework <b aria-hidden="true">↗</b><span>Code · OHTwin</span></a><a class="project-resource" href="https://www.youtube.com/watch?v=zoTlHLOSWgg" target="_blank" rel="noopener noreferrer">Can a digital twin detect hidden clogging? <b aria-hidden="true">↗</b><span>Video · research explainer</span></a><a class="project-resource" href="https://agu26.ipostersessions.com/default.aspx?s=FD-11-93-4A-61-85-51-15-58-FA-E1-5A-8D-7A-A4-B5&amp;guestview=true" target="_blank" rel="noopener noreferrer">View the AGU presentation <b aria-hidden="true">↗</b><span>Conference poster</span></a><a class="project-resource" href="https://openhydroqual.com/wp-content/UsersManual/OpenHydroQual_User_s_Manual.pdf" target="_blank" rel="noopener noreferrer">OpenHydroQual theory and equations <b aria-hidden="true">↗</b><span>Coauthored technical manual · 2025</span></a></aside>
+    </div>
+    <nav class="project-next" aria-label="More projects"><a href="../index.html#work">← Back to selected work</a><a href="asm1-surrogates.html">Next: ASM1 neural-network surrogates →</a></nav>
+  </main>
+  <footer class="footer wrap"><a class="identity" href="../index.html"><span class="monogram" aria-hidden="true">bs<span>.</span></span><span>Behzad Shakouri</span></a><p>Water Systems · Modeling · AI</p><a href="https://github.com/behzadshakouri" target="_blank" rel="noopener noreferrer">GitHub ↗</a><span class="copyright">© <span id="year">2026</span></span></footer>
+</body>
+</html>
+

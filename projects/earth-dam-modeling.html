@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Numerical simulation, uncertainty analysis, soft computing, and MATLAB–FLAC2D automation for earth-dam research.">
+  <meta name="theme-color" content="#faf8f4">
+  <title>Earth-Dam Modeling · Behzad Shakouri</title>
+  <link rel="canonical" href="https://behzadshakouri.github.io/projects/earth-dam-modeling.html">
+  <meta property="og:title" content="Earth-Dam Modeling · Behzad Shakouri">
+  <meta property="og:description" content="Numerical simulation, uncertainty analysis, soft computing, and MATLAB–FLAC2D automation for earth-dam research.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://behzadshakouri.github.io/projects/earth-dam-modeling.html">
+  <meta property="og:image" content="https://behzadshakouri.github.io/assets/social-cover.png">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../theme.css">
+  <link rel="stylesheet" href="../projects.css">
+  <script src="../script.js" defer></script>
+</head>
+<body class="project-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="header">
+    <a class="identity" href="../index.html" aria-label="Behzad Shakouri, home"><span class="monogram" aria-hidden="true">bs<span>.</span></span><span>Behzad Shakouri</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">☰</span></button>
+    <nav id="navigation" aria-label="Main navigation"><a href="../index.html#work">Work</a><a href="../index.html#research">Research</a><a href="../index.html#videos">Videos</a><a href="../index.html#about">About</a><a class="nav-contact" href="../index.html#contact">Let’s connect <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main id="main" class="wrap">
+    <a class="project-breadcrumb" href="../index.html#work">← All selected work</a>
+    <div class="project-hero">
+      <div><p class="eyebrow section-number">EARTH DAMS · NUMERICAL MODELING</p><h1>Study the response.<br><em>Explore the uncertainty.</em></h1><p class="project-deck">A single dam simulation tells only part of the story. My work combines numerical analysis, uncertainty studies, and soft computing to explore how earth dams respond across material properties and loading conditions.</p></div>
+      <dl class="project-meta"><div><dt>My focus</dt><dd>Doctoral research at Urmia University, related journal studies, and reusable MATLAB–FLAC2D automation.</dd></div><div><dt>Methods & tools</dt><dd>MATLAB · FLAC2D · FISH · Soft computing</dd></div></dl>
+    </div>
+    <figure class="project-illustration"><div class="project-art dam-art" aria-hidden="true"><span class="art-kicker">FROM ONE MODEL TO MANY</span><svg viewBox="0 0 380 210" fill="none"><defs><pattern id="mesh" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="skewX(-12)"><path d="M13 0H0V13" stroke="#5e6f65" stroke-width=".65"/></pattern><clipPath id="dam-clip"><path d="M65 169L170 57H208L330 169Z"/></clipPath></defs><path d="M26 113H131L79 169H26Z" fill="#83b3bf"/><path d="M26 113H130" stroke="#447d90" stroke-width="1.5"/><path d="M65 169L170 57H208L330 169Z" fill="#c7bb93"/><path d="M163 169L181 57H197L221 169Z" fill="#b77e58"/><path d="M173 169L185 57H193L209 169Z" fill="#cc9368"/><rect x="26" y="169" width="330" height="22" fill="#9ba895"/><rect x="26" y="53" width="330" height="140" fill="url(#mesh)" clip-path="url(#dam-clip)"/><path d="M188 169V195" stroke="#b77e58" stroke-width="5"/><path d="M51 130H99M37 145H84" stroke="#b8d7da" stroke-width="1"/></svg><span class="art-foot">NUMERICAL SIMULATION + UNCERTAINTY</span></div><figcaption>Illustration of the project’s modeling approach.</figcaption></figure>
+    <div class="project-content">
+      <div class="project-story"><section><h2>The question</h2><p>Earth-dam response depends on the interaction of geometry, materials, water levels, and loading. Numerical models help investigate that behavior, but exploring many uncertain inputs can require large numbers of repeated analyses.</p></section>
+<section><h2>My contribution</h2><p>During my Ph.D. at Urmia University, September 2017–September 2023, I developed coupled numerical and soft-computing approaches for earth-dam performance assessment. My first-author 2023 paper connects FLAC2D simulations, sensitivity analysis, and optimized extreme learning machines for first-impoundment modeling.</p><p>I also developed a reusable MATLAB–FLAC2D runner for static and factor-of-safety batches, including realization-specific inputs, FISH utilities, and result archiving.</p></section>
+<section><h2>Two connected workflows</h2><ol><li><strong>Numerical automation:</strong> prepare parameter realizations, execute FLAC2D models, and archive model states and outputs.</li><li><strong>Surrogate research:</strong> use numerical responses to train and assess soft-computing models for repeated scenario evaluation.</li></ol><p>The generic runner and the paper-specific reproducibility repository serve different purposes. The runner supports reusable automation; the research repository records the configurations, data contracts, and reference results for individual studies.</p></section>
+<section><h2>What the work contributes</h2><p>The 2023 study demonstrates a collaborative numerical–soft-computing approach to first impoundment. The automation software makes repeated static and factor-of-safety analyses easier to organize and trace.</p><p>Surrogate performance remains tied to the investigated inputs and responses. New geometries or loading regimes require appropriate numerical checks and validation.</p></section></div>
+      <aside class="project-sidebar" aria-labelledby="resources-title"><p class="eyebrow">CONTINUE EXPLORING</p><h2 id="resources-title">Research, code<br>& context.</h2><p>Follow the work through its original sources and supporting software.</p><a class="project-resource" href="https://doi.org/10.1016/j.compgeo.2023.105814" target="_blank" rel="noopener noreferrer">Read the first-impoundment paper <b aria-hidden="true">↗</b><span>Computers and Geotechnics · 2023</span></a><a class="project-resource" href="https://github.com/behzadshakouri/Dam_Model_FLAC2D_Runner" target="_blank" rel="noopener noreferrer">Explore the automation framework <b aria-hidden="true">↗</b><span>MATLAB–FLAC2D runner</span></a><a class="project-resource" href="https://github.com/behzadshakouri/EarthDam-FLAC2D-SoftComputing" target="_blank" rel="noopener noreferrer">Explore the research workflows <b aria-hidden="true">↗</b><span>Paper-specific code and reference results</span></a><a class="project-resource" href="https://www.youtube.com/watch?v=bE2Jw2wDikY" target="_blank" rel="noopener noreferrer">Watch the automation overview <b aria-hidden="true">↗</b><span>Video · MATLAB–FLAC2D</span></a></aside>
+    </div>
+    <nav class="project-next" aria-label="More projects"><a href="../index.html#work">← Back to selected work</a><a href="openhydrotwin.html">Next: OpenHydroTwin →</a></nav>
+  </main>
+  <footer class="footer wrap"><a class="identity" href="../index.html"><span class="monogram" aria-hidden="true">bs<span>.</span></span><span>Behzad Shakouri</span></a><p>Water Systems · Modeling · AI</p><a href="https://github.com/behzadshakouri" target="_blank" rel="noopener noreferrer">GitHub ↗</a><span class="copyright">© <span id="year">2026</span></span></footer>
+</body>
+</html>
+

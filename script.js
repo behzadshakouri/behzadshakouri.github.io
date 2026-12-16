@@ -35,6 +35,7 @@
   }
 
   const canvas = document.querySelector('#terrain');
+  if (!canvas) return;
   const ctx = canvas.getContext('2d');
   const slider = document.querySelector('#rainfall');
   const value = document.querySelector('#rainfall-value');
