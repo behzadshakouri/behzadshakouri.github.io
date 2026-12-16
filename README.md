@@ -61,6 +61,7 @@ Open [http://127.0.0.1:4173](http://127.0.0.1:4173). You can also open
 |---|---|
 | `index.html` | Biography, selected work, publications, video links, and page metadata |
 | `styles.css` | Colors, typography, and responsive layout |
+| `theme.css` | Navy, teal, and copper palette and journal-publication styling |
 | `script.js` | Mobile navigation and illustrative watershed animation |
 | `assets/` | Profile photo, video thumbnails, favicon, and social-preview artwork |
 | `.nojekyll` | Publishes the static files without Jekyll processing |
@@ -84,3 +85,21 @@ Publication links point to DOI records, and featured videos link to my YouTube
 channel. The OpenHydroTwin project links to its shared upstream repository and
 AGU presentation. Project artwork is original SVG/canvas work; the portrait and
 video thumbnails come from my existing public profile and channel materials.
+
+### Journal selection
+
+The research section features six journal articles using their 2026 citation
+years, verified against publisher and Crossref records on December 16, 2026.
+The 2025 strings in the ASM1 and Ain Shams article DOIs do not replace the
+journal citation year. The associated Ain Shams corrigendum is linked beside
+the original article; it is not counted as an additional research paper.
+Earlier 2023 work remains accessible beneath the recent selection.
+
+Title, authorship, journal, and date records:
+
+- [ASM1 surrogates](https://doi.org/10.1016/j.jwpe.2025.109246)
+- [Geostructural response and IAA](https://doi.org/10.1016/j.soildyn.2026.110162) · [NIST record](https://www.nist.gov/publications/anatomy-geostructural-response-and-failure-uncertainty-iaa)
+- [Watershed-scale real-time control](https://doi.org/10.1061/JSWBAY.SWENG-701)
+- [Urban water consumption](https://doi.org/10.1038/s41598-026-74028-y)
+- [Transient seepage and stability](https://doi.org/10.1016/j.asej.2025.103825) · [Corrigendum](https://doi.org/10.1016/j.asej.2025.103872)
+- [Rapid-drawdown scenarios](https://doi.org/10.1007/s42452-026-09633-7)

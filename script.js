@@ -15,6 +15,25 @@
   document.addEventListener('click', event => { if (!event.target.closest('.header')) closeMenu(); });
   document.querySelector('#year').textContent = new Date().getFullYear();
 
+  const researchToolbar = document.querySelector('.research-toolbar');
+  const filters = document.querySelectorAll('[data-filter]');
+  const publications = [...document.querySelectorAll('.publication[data-area]')];
+  const publicationCount = document.querySelector('#publication-count');
+  if (researchToolbar && publications.length) {
+    researchToolbar.hidden = false;
+    filters.forEach(button => button.addEventListener('click', () => {
+      const area = button.dataset.filter;
+      filters.forEach(filter => filter.setAttribute('aria-pressed', String(filter === button)));
+      let count = 0;
+      publications.forEach(publication => {
+        const show = area === 'all' || publication.dataset.area === area;
+        publication.hidden = !show;
+        if (show) count++;
+      });
+      publicationCount.textContent = `${count} journal ${count === 1 ? 'article' : 'articles'}`;
+    }));
+  }
+
   const canvas = document.querySelector('#terrain');
   const ctx = canvas.getContext('2d');
   const slider = document.querySelector('#rainfall');
