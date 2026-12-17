@@ -90,8 +90,15 @@ if (panel) {
       }
       ctx.fillStyle = '#b77b58';
       ctx.beginPath(); ctx.moveTo(w * 0.45, base);
-      ctx.lineTo(crestLeft + deform(1) + 2, top); ctx.lineTo(crestRight + deform(1) - 2, top);
-      ctx.lineTo(w * 0.60, base); ctx.closePath(); ctx.fill();
+      for (let i = 1; i <= 24; i++) {
+        const z = i / 24;
+        ctx.lineTo(w * 0.45 + (crestLeft + 2 - w * 0.45) * z + deform(z), y(z));
+      }
+      for (let i = 24; i >= 0; i--) {
+        const z = i / 24;
+        ctx.lineTo(w * 0.60 + (crestRight - 2 - w * 0.60) * z + deform(z), y(z));
+      }
+      ctx.closePath(); ctx.fill();
       ctx.restore();
       damPath(); ctx.strokeStyle = '#e8d7b2'; ctx.lineWidth = 1; ctx.stroke();
       ctx.fillStyle = '#758276'; ctx.fillRect(0, base, w, 16);
@@ -100,21 +107,26 @@ if (panel) {
       if (model.depth > 0) {
         for (let i = 1; i <= 5; i++) {
           const z = f * (1 - i / 6), x = upstream(z), yy = y(z);
-          const length = 7 + (model.depth / 55) * (i / 6) * Math.min(42, w * 0.12);
-          arrow(ctx, x - length - 4, yy, x - 3, yy, '#b7f0f0', 4);
+          // Inward screen-space normal to the displayed, deformed upstream face.
+          const tangentX = crestLeft - left + 2 * shift * z;
+          const norm = Math.hypot(height, tangentX);
+          const nx = height / norm, ny = tangentX / norm;
+          const length = (model.depth / 55) * (i / 6) * Math.min(60, w * 0.18);
+          arrow(ctx, x - nx * length, yy - ny * length, x, yy,
+            '#b7f0f0', Math.min(4, length * 0.4));
         }
       }
       const crestX = (crestLeft + crestRight) / 2 + shift;
       ctx.beginPath(); ctx.arc(crestX, top, 3.5, 0, 2 * Math.PI); ctx.fillStyle = '#fff1d0'; ctx.fill();
       ctx.fillStyle = '#e6d9be'; ctx.font = '9px sans-serif'; ctx.fillText('60 m', crestX + 8, top - 9);
       ctx.fillStyle = '#d4e1e4'; ctx.font = `${w < 400 ? 8 : 10}px monospace`;
-      ctx.fillText('IDEALIZED CROSS-SECTION', 13, 22);
+      ctx.fillText('SCHEMATIC · NOT TO SCALE', 13, 22);
       ctx.textAlign = 'right'; ctx.fillStyle = '#d4b99a'; ctx.fillText('Motion ×24', w - 13, 22); ctx.textAlign = 'left';
       const groundY = base + 41, groundX = w * 0.5;
       if (Math.abs(sample.acceleration) > 0.04) {
         const distance = sample.acceleration / DAM.gravity * w * 0.21;
-        arrow(ctx, groundX, groundY, groundX + distance, groundY, '#bca7df', 5);
-      } else { ctx.fillStyle = '#bca7df'; ctx.fillRect(groundX - 2, groundY - 1, 4, 2); }
+        arrow(ctx, groundX, groundY, groundX + distance, groundY, '#80d2db', 5);
+      } else { ctx.fillStyle = '#80d2db'; ctx.fillRect(groundX - 2, groundY - 1, 4, 2); }
       ctx.fillStyle = '#bdcdd5'; ctx.font = '9px sans-serif'; ctx.textAlign = 'center';
       ctx.fillText('Ground acceleration', groundX, h - 9); ctx.textAlign = 'left';
     }
@@ -164,9 +176,10 @@ if (panel) {
       drawSection(model.samples[index]); drawSignal(); clock.textContent = `${elapsed.toFixed(1)} s`;
     }
     function stop() { running = false; if (frame !== null) cancelAnimationFrame(frame); frame = null; }
-    function tick(now) {
+    function tick() {
       if (!running) return;
-      elapsed = Math.min(DAM.duration, baseTime + (now - startTime) / 1000);
+      // Use the same monotonic clock as resume(), including in embedded browsers.
+      elapsed = Math.min(DAM.duration, baseTime + (performance.now() - startTime) / 1000);
       render();
       if (elapsed >= DAM.duration) {
         stop(); pause.disabled = true; status.textContent = 'Finished · change the inputs or run again.';
