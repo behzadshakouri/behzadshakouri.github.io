@@ -1,0 +1,46 @@
+.dam-explorer{margin:0 0 50px;padding:30px;border:1px solid #d8c9bb;border-radius:15px;background:linear-gradient(130deg,#faf0e4,#e8edf5);scroll-margin-top:30px}
+.dam-explorer-heading{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:24px}
+.dam-explorer-heading .eyebrow{font-size:9px;color:#906140;margin-bottom:12px}
+.dam-explorer h2{font:400 36px/1.15 var(--serif);letter-spacing:-.8px;margin:0;color:#503e39}
+.dam-explorer h2 em{color:#9c633c;font-weight:400}
+.dam-explorer-heading>p{font-size:12px;line-height:1.8;color:#536777;max-width:310px;margin:0}
+.dam-lab-grid{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(240px,1fr);gap:24px;align-items:start}
+.dam-view{min-width:0;background:#183044;border:1px solid #24465b;border-radius:10px;overflow:hidden}
+.dam-view-heading{padding:16px 20px;display:flex;justify-content:space-between;gap:15px;color:#c6d9df;font:8px/1.7 var(--mono);letter-spacing:.6px;border-bottom:1px solid #426071}
+.dam-view canvas{width:100%;height:320px;display:block}
+.dam-view canvas.dam-signal{height:210px;border-top:1px solid #426071}
+.dam-legend{display:flex;flex-wrap:wrap;gap:13px;padding:13px 18px;border-top:1px solid #426071;font-size:10px;color:#c9d7dc;line-height:1.8}
+.dam-legend span{display:inline-flex;align-items:center;gap:7px}
+.dam-legend i{display:inline-block;width:17px;height:2px;background:#80d2db}
+.dam-legend span:nth-child(2) i{background:#edba85}
+.dam-controls{padding:23px;border:1px solid #c8cfda;border-radius:10px;background:#fbfaf8}
+.dam-control{margin-bottom:24px}
+.dam-control>div{display:flex;justify-content:space-between;gap:15px;align-items:baseline;margin-bottom:11px}
+.dam-control label{font-size:12px;color:#3c5265;font-weight:600}
+.dam-control output{font:11px var(--mono);color:#8b5838;white-space:nowrap}
+.dam-control input{width:100%;accent-color:#a37149;cursor:pointer}
+.dam-control:nth-child(2) input{accent-color:#796198}
+.dam-control:nth-child(3) input{accent-color:#237f88}
+.dam-control>p{display:flex;justify-content:space-between;font:8px/1.8 var(--mono);color:#6a7c87;margin:5px 0 0}
+.dam-actions{display:flex;flex-wrap:wrap;gap:9px}
+.dam-actions button{cursor:pointer;border:1px solid #c1c6d1;border-radius:6px;padding:9px 13px;color:#475b70;background:#f0f1f5;font-size:11px}
+.dam-actions button:first-child{background:#66517e;border-color:#66517e;color:white}
+.dam-actions button:first-child:hover{background:#7b6295}
+.dam-actions button:disabled{opacity:.45;cursor:default}
+.dam-status{font-size:11px;line-height:1.7;color:#647281;min-height:19px;margin:14px 0 0}
+.dam-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:20px 0 0}
+.dam-metrics>div{padding:17px 19px;background:#ffffffa1;border:1px solid #d7d9dd;border-radius:8px}
+.dam-metrics dt{font-size:10px;line-height:1.7;color:#5b6c77;margin-bottom:9px}
+.dam-metrics dd{font:400 25px/1.2 var(--serif);color:#4f405e;margin:0}
+.dam-metrics dd small{font:9px var(--mono);color:#6c7180}
+.dam-metrics>div:first-child dd{color:#247480}
+.dam-metrics>div:nth-child(2) dd{color:#966139}
+.dam-assumptions{margin-top:20px;font-size:12px;line-height:1.9;color:#526575}
+.dam-assumptions summary{cursor:pointer;color:#725477;font-weight:600;padding:5px 0}
+.dam-assumptions summary:focus-visible{outline:3px solid #956d43;outline-offset:4px}
+.dam-assumptions p{margin:12px 0 0;max-width:940px}
+.dam-assumptions a{color:#196d7e;text-decoration:underline;text-underline-offset:3px}
+.dam-jump{display:inline-block;margin-top:20px;font-size:12px;color:#935e37;border-bottom:1px solid #c7a786;padding-bottom:4px}
+@media(max-width:1000px){.dam-explorer{padding:25px}.dam-lab-grid{grid-template-columns:minmax(0,1.5fr) minmax(220px,1fr);gap:18px}.dam-controls{padding:20px}.dam-explorer h2{font-size:32px}.dam-view canvas{height:300px}}
+@media(max-width:800px){.dam-lab-grid{grid-template-columns:1fr}.dam-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.dam-control{margin:0}.dam-control>div{display:block}.dam-control output{display:block;margin-top:8px}.dam-actions,.dam-status{grid-column:1/-1}.dam-status{margin:0}.dam-metrics{gap:10px}.dam-metrics>div{padding:15px}.dam-metrics dd{font-size:24px}}
+@media(max-width:600px){.dam-explorer{padding:20px 15px;margin-bottom:33px}.dam-explorer-heading{display:block}.dam-explorer h2{font-size:31px}.dam-explorer-heading>p{max-width:none;margin-top:16px;font-size:12px}.dam-controls{display:block;padding:21px;grid-row:1}.dam-view{grid-row:2}.dam-control{margin-bottom:22px}.dam-control>div{display:flex}.dam-control output{display:inline;margin:0}.dam-actions{gap:8px}.dam-status{margin-top:13px}.dam-view canvas{height:265px}.dam-view canvas.dam-signal{height:205px}.dam-view-heading{font-size:7px;padding:13px}.dam-view-heading span:last-child{font-size:6px}.dam-metrics{grid-template-columns:1fr}.dam-metrics>div{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:16px}.dam-metrics dt{margin:0;max-width:155px}.dam-metrics dd{font-size:26px}.dam-assumptions{font-size:12px}.dam-legend{font-size:9px;gap:9px}.dam-actions button{padding:10px 12px}}

@@ -45,6 +45,8 @@ citations, and licensing.
 - An Around the Web profile area, using direct links from the owner's YouTube
   channel, plus a first-impoundment video link on the homepage and dam project page.
 - Original SVG project illustrations and an interactive watershed visualization.
+- A dam explorer with adjustable reservoir level, shaking strength, and frequency,
+  animated schematic response, pressure/load readouts, and time histories.
 - Keyboard-accessible navigation and support for reduced-motion preferences.
 - Local images and plain HTML, CSS, and JavaScript; no build step or package installation.
 - Automatic publishing through GitHub Pages when changes reach `main`.
@@ -72,6 +74,9 @@ Open [http://127.0.0.1:4173](http://127.0.0.1:4173). You can also open
 | `assets/` | Profile photo, video thumbnails, favicon, and social-preview artwork |
 | `projects/` | Project narratives, contributions, illustrations, and original sources |
 | `projects.css` | Project-page layouts and illustration styling |
+| `dam-model.mjs` | Educational hydrostatic-load and single-oscillator calculations |
+| `dam-explorer.js` | Dam controls, canvas graphics, and playback |
+| `dam-explorer.css` | Responsive dam-explorer layout |
 | `research.html` | Journal archive, AGU/IWA/APG conference contributions, research themes, and theory manual |
 | `assets/behzad-shakouri-cv.pdf` | Downloadable selected public CV |
 | `scripts/build_public_cv.py` | Regenerates the CV from public website content |
@@ -112,6 +117,32 @@ The first-impoundment series links to the channel's
 
 The project illustrations are original inline SVG artwork. They explain the
 modeling themes and do not represent measured data or computed research results.
+
+### Dam explorer
+
+The dam explorer is an educational elastic illustration, not a calibrated model
+of a real dam or a replacement for FLAC2D/slope-stability analysis. It combines
+the horizontal hydrostatic resultant per metre with a single-degree-of-freedom
+base-excited oscillator. Water depth controls the static equilibrium; shaking
+strength and frequency control an eight-second synthetic acceleration pulse,
+followed by four seconds of free vibration. The assumed period, damping,
+geometry, density, omitted mechanisms, and 24x motion magnification are documented
+beside the controls. The cross-section is schematic.
+
+Playback starts only on request, supports pause/resume and reset, and pauses
+when the page is hidden or the explorer leaves the viewport. Reduced-motion
+users receive a calculated peak snapshot instead of playback.
+
+The calculations use standard
+[hydrostatic-force equations](https://tutorial.math.lamar.edu/classes/calcII/hydrostaticpressure.aspx)
+and the [relative base-excitation equation](https://opensees.github.io/OpenSeesDocumentation/user/manual/model/pattern/uniformExcitationPattern.html).
+No external solver runs in the browser. Check the model's zero-input response,
+static equilibrium, hydrostatic scaling, linearity, resonance, decay, and numerical
+convergence with:
+
+```sh
+node tests/dam-model.test.mjs
+```
 
 ### Public CV and updates
 
