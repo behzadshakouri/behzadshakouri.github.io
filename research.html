@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#152f47">
-  <meta name="description" content="Behzad Shakouri’s research themes, selected journal publications, related code, and OpenHydroQual technical resources.">
+  <meta name="description" content="Behzad Shakouri’s research themes, English-language journal publications, conference contributions, related code, and OpenHydroQual technical resources.">
   <title>Research & Publications · Behzad Shakouri</title>
   <link rel="canonical" href="https://behzadshakouri.github.io/research.html">
   <meta property="og:title" content="Research & Publications · Behzad Shakouri">
@@ -14,7 +14,7 @@
   <meta property="og:image" content="https://behzadshakouri.github.io/assets/social-cover.png">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="theme.css?v=20261216b">
+  <link rel="stylesheet" href="theme.css?v=20261216c">
   <script src="script.js" defer></script>
 </head>
 <body class="research-page">
@@ -28,20 +28,23 @@
   </header>
   <main id="main">
     <section class="research-section" id="research" aria-labelledby="research-title"><div class="wrap section">
-      <div class="section-heading"><div><p class="eyebrow section-number">RESEARCH & SELECTED PUBLICATIONS</p><h1 id="research-title">Research, methods<br>& <em>publications.</em></h1></div><a class="text-link" href="https://scholar.google.com/citations?user=0lTtuMoAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Complete bibliography on Scholar <span aria-hidden="true">↗</span></a></div>
-      <p class="research-intro">Selected journal work connecting water-system modeling, machine learning, and the behavior of hydraulic infrastructure under uncertainty.</p>
+      <div class="section-heading"><div><p class="eyebrow section-number">RESEARCH & PUBLICATIONS</p><h1 id="research-title">Research, methods<br>& <em>publications.</em></h1></div><a class="text-link" href="https://scholar.google.com/citations?user=0lTtuMoAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Complete bibliography on Scholar <span aria-hidden="true">↗</span></a></div>
+      <p class="research-intro">Journal articles, conference contributions, and technical resources spanning water-system modeling, machine learning, hydraulics, and dam engineering.</p>
+      <nav class="research-jump-links" aria-label="Research page sections"><a href="#journal-articles">12 journal articles</a><a href="#conference-contributions">3 conference contributions</a><a href="#technical-resources">Technical resources</a></nav>
       <div class="research-directions" aria-label="Research themes and future questions">
         <article><p class="direction-label">01 / STORMWATER DIGITAL TWINS</p><h3>From observations<br>to operational insight.</h3><p>I develop workflows that connect hydrologic and hydraulic models with observations, Bayesian assimilation, and AI surrogates for stormwater infrastructure.</p><p class="next-question"><span>Next questions</span> When do updated models improve forecasts, and how do sensor dropout and rainfall uncertainty affect warning reliability?</p></article>
         <article><p class="direction-label">02 / DAM PERFORMANCE & UNCERTAINTY</p><h3>Understand the response.<br>Test the uncertainty.</h3><p>My work combines numerical simulation and soft computing to investigate first impoundment, seepage, rapid drawdown, and seismic response in earth dams.</p><p class="next-question"><span>Next questions</span> How can observations and surrogate models support rapid scenario screening, and when is a full numerical analysis needed?</p></article>
       </div>
+      <div class="research-list-heading" id="journal-articles"><p class="eyebrow">PUBLISHED RESEARCH</p><h2>Journal articles</h2><p>English-language publications, newest citation years first.</p></div>
       <div class="research-toolbar" hidden>
         <div class="research-filters" role="group" aria-label="Filter publications by research area">
-          <button type="button" data-filter="all" aria-pressed="true">All research</button>
+          <button type="button" data-filter="all" aria-pressed="true">All journals</button>
           <button type="button" data-filter="ai" aria-pressed="false">AI & data</button>
           <button type="button" data-filter="stormwater" aria-pressed="false">Stormwater</button>
           <button type="button" data-filter="dams" aria-pressed="false">Dams & uncertainty</button>
+          <button type="button" data-filter="hydraulics" aria-pressed="false">Hydraulics</button>
         </div>
-        <p id="publication-count" role="status" aria-live="polite">7 journal articles</p>
+        <p id="publication-count" role="status" aria-live="polite">12 journal articles</p>
       </div>
       <div class="publications">
         <article class="publication" data-area="ai">
@@ -62,12 +65,35 @@
         <article class="publication" data-area="dams">
           <span class="pub-year">2026</span><div><p class="pub-journal">Discover Applied Sciences</p><h3><a href="https://doi.org/10.1007/s42452-026-09633-7" target="_blank" rel="noopener noreferrer">Scenario-based stability analysis of an embankment dam under rapid drawdown conditions <span class="inline-arrow" aria-hidden="true">↗</span></a></h3><p class="pub-authors">Mohammed Mohsin Salman, Mirali Mohammadi & <strong>Behzad Shakouri</strong></p><p class="pub-summary">Comparing rapid-drawdown scenarios through sequential seepage and stability analyses to understand the transient response of an embankment dam.</p><div class="pub-bottom"><span class="research-tag">Reservoir drawdown</span><span class="research-tag">Dam engineering</span></div></div>
         </article>
+        <article class="publication" data-area="ai">
+          <span class="pub-year">2024</span><div><p class="pub-journal">Earth Science Informatics <span>Vol. 17 · 5419–5433</span></p><h3><a href="https://doi.org/10.1007/s12145-024-01435-y" target="_blank" rel="noopener noreferrer">Prediction of soil classification in a metro line from seismic wave velocities using soft computing techniques <span class="inline-arrow" aria-hidden="true">↗</span></a></h3><p class="pub-authors">Hosein Chatrayi, Farnusch Hajizadeh & <strong>Behzad Shakouri</strong></p><p class="pub-summary">Using neural networks and seismic-wave velocities to infer soil classification for geotechnical and seismic-site assessment.</p><div class="pub-bottom"><span class="research-tag">Geophysical data</span><span class="research-tag">Soil classification</span></div></div>
+        </article>
         <article class="publication" data-area="dams">
           <span class="pub-year">2023</span><div><p class="pub-journal">Computers and Geotechnics <span>Vol. 164 · 105814</span></p><h3><a href="https://doi.org/10.1016/j.compgeo.2023.105814" target="_blank" rel="noopener noreferrer">A collaborative numerical simulation-soft computing approach for earth dams first impoundment modeling <span class="inline-arrow" aria-hidden="true">↗</span></a></h3><p class="pub-authors"><strong>Behzad Shakouri</strong>, Mirali Mohammadi, Mir Jafar Sadegh Safari & Mohammad Amin Hariri-Ardebili</p><p class="pub-summary">Combining FLAC2D simulations, sensitivity analysis, and optimized extreme learning machines to assess material uncertainty during the first impoundment of an earth dam.</p><div class="pub-bottom"><span class="research-tag">Soft computing</span><span class="research-tag">Earth-dam uncertainty</span><a href="https://github.com/behzadshakouri/EarthDam-FLAC2D-SoftComputing/tree/main/task1_first_impoundment" target="_blank" rel="noopener noreferrer">Related code ↗</a></div></div>
         </article>
+        <article class="publication" data-area="hydraulics">
+          <span class="pub-year">2023</span><div><p class="pub-journal">Environmental Science and Pollution Research <span>Vol. 30 · 76853–76866</span></p><h3><a href="https://doi.org/10.1007/s11356-023-27388-1" target="_blank" rel="noopener noreferrer">Energy loss and contraction coefficients-based vertical sluice gate’s discharge coefficient under submerged flow using symbolic regression <span class="inline-arrow" aria-hidden="true">↗</span></a></h3><p class="pub-authors"><strong>Behzad Shakouri</strong>, Imren Ismail & Mir Jafar Sadegh Safari</p><p class="pub-summary">Combining energy–momentum relations and symbolic regression to estimate submerged sluice-gate discharge using energy-loss and contraction coefficients.</p><div class="pub-bottom"><span class="research-tag">Hydraulic structures</span><span class="research-tag">Symbolic regression</span></div></div>
+        </article>
+        <article class="publication" data-area="hydraulics">
+          <span class="pub-year">2022</span><div><p class="pub-journal">Arabian Journal of Geosciences <span>Vol. 15 · Article 483</span></p><h3><a href="https://doi.org/10.1007/s12517-022-09691-2" target="_blank" rel="noopener noreferrer">Experimental and numerical examination of flow resistance in plane bed streams <span class="inline-arrow" aria-hidden="true">↗</span></a></h3><p class="pub-authors">Vahid Hassanzadeh Vayghan, Mirali Mohammadi & <strong>Behzad Shakouri</strong></p><p class="pub-summary">An experimental and numerical investigation of flow resistance in plane-bed streams.</p><div class="pub-bottom"><span class="research-tag">Open-channel flow</span><span class="research-tag">Flow resistance</span></div></div>
+        </article>
+        <article class="publication" data-area="ai">
+          <span class="pub-year">2020</span><div><p class="pub-journal">Arabian Journal of Geosciences <span>Vol. 13 · Article 835</span></p><h3><a href="https://doi.org/10.1007/s12517-020-05772-2" target="_blank" rel="noopener noreferrer">Predicting reservoir volume reduction using artificial neural network <span class="inline-arrow" aria-hidden="true">↗</span></a></h3><p class="pub-authors">Hadi Iraji, Mirali Mohammadi, <strong>Behzad Shakouri</strong> & Sarita Gajbhiye Meshram</p><p class="pub-summary">Applying artificial neural networks to reservoir volume reduction and sediment distribution, with Baroon Dam as the case study.</p><div class="pub-bottom"><span class="research-tag">Reservoir sedimentation</span><span class="research-tag">Neural networks</span></div></div>
+        </article>
+        <article class="publication" data-area="dams">
+          <span class="pub-year">2020</span><div><p class="pub-journal">Geotechnical and Geological Engineering <span>Vol. 38 · 151–167</span></p><h3><a href="https://doi.org/10.1007/s10706-019-01004-x" target="_blank" rel="noopener noreferrer">Evaluation of Penetration Depth for Cutoff Walls in the Core of Earth Dams <span class="inline-arrow" aria-hidden="true">↗</span></a></h3><p class="pub-authors"><strong>Behzad Shakouri</strong> & Mirali Mohammadi</p><p class="pub-summary">Evaluating how cutoff-wall penetration into an earth-dam core affects seepage, hydraulic gradients, stresses, and displacements at Anbaran Dam.</p><div class="pub-bottom"><span class="research-tag">Cutoff walls</span><span class="research-tag">Seepage & deformation</span></div></div>
+        </article>
       </div>
       <div class="research-footer"><p>Years follow journal citation records.</p></div>
-      <aside class="technical-resource" aria-labelledby="manual-title">
+      <section class="conference-section" id="conference-contributions" aria-labelledby="conference-title">
+        <div class="conference-heading"><div><p class="eyebrow">SHARING THE WORK</p><h2 id="conference-title">Conferences & <em>presentations.</em></h2></div><p>AGU, IWA, and APG contributions, listed separately from journal articles.</p></div>
+        <div class="conference-grid">
+          <article class="conference-card"><p class="conference-type"><time datetime="2026">2026</time><span>Poster / conference abstract</span></p><p class="conference-event">AGU26</p><h3>From Sensing to Early Warning: Streaming Bayesian Assimilation in Asset-Scale Digital Twins of Green Stormwater Infrastructure</h3><p class="conference-authors"><strong>Behzad Shakouri</strong>, Rebecca Kiriazes, Sean Morgenstern & Arash Massoudieh</p><p class="conference-meta">Session H059 · Abstract 2083216</p><p class="conference-summary">A synthetic bioretention proof of concept for detecting changing infiltration capacity. The demonstrated calibration uses a genetic algorithm; streaming Bayesian uncertainty estimation is future work.</p><div class="conference-links"><a href="https://agu26.ipostersessions.com/default.aspx?s=FD-11-93-4A-61-85-51-15-58-FA-E1-5A-8D-7A-A4-B5&amp;guestview=true" target="_blank" rel="noopener noreferrer">View the iPoster <span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/watch?v=zoTlHLOSWgg" target="_blank" rel="noopener noreferrer">Watch the explainer <span aria-hidden="true">↗</span></a></div></article>
+          <article class="conference-card"><p class="conference-type"><time datetime="2022">2022</time><span>Conference paper</span></p><p class="conference-event">IWA World Water Congress & Exhibition</p><h3>First Impoundment Response Analysis of an Earth Dam using Coupled Numerical-Soft Computing technique</h3><p class="conference-authors"><strong>Behzad Shakouri</strong>, Mirali Mohammadi, Mir Jafar Sadegh Safari & Mohammad Amin Hariri-Ardebili</p><p class="conference-meta">11–15 September 2022 · Copenhagen, Denmark</p><p class="conference-summary">Coupled numerical and soft-computing models for the first-impoundment response of Maku Dam.</p><div class="conference-links"><a href="https://www.researchgate.net/publication/373994303_First_Impoundment_Response_Analysis_of_an_Earth_Dam_using_Coupled_Numerical-Soft_Computing_technique" target="_blank" rel="noopener noreferrer">Conference paper <span aria-hidden="true">↗</span></a><a href="https://avesis.yasar.edu.tr/publication/details/a669d609-69d7-48f0-aca0-69ca4acb12e9/first-impoundment-response-analysis-of-an-earth-dam-using-coupled-numerical-soft-computing-technique" target="_blank" rel="noopener noreferrer">Institutional record <span aria-hidden="true">↗</span></a></div></article>
+          <article class="conference-card"><p class="conference-type"><time datetime="2021">2021</time><span>Conference paper</span></p><p class="conference-event">5th Asia-Pacific Group – International Symposium on Water and Dams</p><h3>On the Effect of Clay Core Shape on Dynamic Response of Embankment Dams</h3><p class="conference-authors"><strong>Behzad Shakouri</strong> & Mirali Mohammadi</p><p class="conference-meta">24–27 February 2021 · New Delhi, India</p><p class="conference-summary">Investigating the influence of clay-core geometry on the dynamic response of an embankment dam, using Agh-Chai Dam as the case study.</p><div class="conference-links"><a href="https://www.researchgate.net/publication/371159330_On_the_Effect_of_Clay_Core_Shape_on_Dynamic_Response_of_Embankment_Dams" target="_blank" rel="noopener noreferrer">Conference paper record <span aria-hidden="true">↗</span></a></div></article>
+        </div>
+      </section>
+      <aside class="technical-resource" id="technical-resources" aria-labelledby="manual-title">
         <div class="resource-type"><span>2025</span><span>TECHNICAL RESOURCE</span></div>
         <div><p class="pub-journal">EnviroInformatics · Theory & equations manual</p><h3 id="manual-title"><a href="https://openhydroqual.com/wp-content/UsersManual/OpenHydroQual_User_s_Manual.pdf" target="_blank" rel="noopener noreferrer">OpenHydroQual: Theory and Equations Manual <span class="inline-arrow" aria-hidden="true">↗</span></a></h3><p class="pub-authors">Arash Massoudieh & <strong>Behzad Shakouri</strong></p><p class="pub-summary">The theoretical foundation and governing equations behind OpenHydroQual’s modular, process-based framework for hydrologic and water-quality modeling.</p><div class="pub-bottom"><span class="research-tag">Process-based modeling</span><span class="research-tag">Hydrology & water quality</span><a href="https://openhydroqual.com/" target="_blank" rel="noopener noreferrer">OpenHydroQual website ↗</a></div></div>
       </aside>

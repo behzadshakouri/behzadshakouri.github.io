@@ -96,11 +96,13 @@ for item in home.select('.education-grid > div'):
         plain(' | '.join(text(x) for x in item.select('dd')), 'small'),
     ]))
 
-story += [PageBreak(), plain('Selected publications', 'name'),
-          plain('Journal articles and a technical resource', 'tagline'),
+story += [PageBreak(), plain('Journal publications', 'name'),
+          plain('English-language journal articles', 'tagline'),
           para('Journal citation years are shown. For the complete bibliography, see '
                + link('Google Scholar', 'https://scholar.google.com/citations?user=0lTtuMoAAAAJ&hl=en') + '.', 'small')]
-for paper in research.select('.publication'):
+for index, paper in enumerate(research.select('.publication')):
+    if index == 8:
+        story += [PageBreak(), plain('Publications / continued', 'name')]
     title = paper.select_one('h3 a')
     authors = text(paper.select_one('.pub-authors'))
     journal = text(paper.select_one('.pub-journal'))
@@ -113,6 +115,20 @@ for paper in research.select('.publication'):
         blocks.append(para(link('Associated corrigendum', correction['href']), 'small'))
     blocks.append(Spacer(1, 8))
     story.append(KeepTogether(blocks))
+story.append(section('Conference contributions'))
+for card in research.select('.conference-card'):
+    year = text(card.select_one('.conference-type time'))
+    event = text(card.select_one('.conference-event'))
+    meta = text(card.select_one('.conference-meta'))
+    kind = text(card.select_one('.conference-type span'))
+    source = card.select_one('.conference-links a')
+    story.append(KeepTogether([
+        plain(text(card.select_one('h3')), 'pub'),
+        plain(text(card.select_one('.conference-authors')), 'small'),
+        plain(year + ' | ' + event + ' | ' + meta, 'small'),
+        para(escape(kind) + ' | ' + link('Presentation / paper record', source['href']), 'small'),
+        Spacer(1, 7),
+    ]))
 manual = research.select_one('.technical-resource')
 manual_link = manual.select_one('h3 a')
 story += [section('Technical resource'), plain(text(manual_link), 'item'),

@@ -39,9 +39,9 @@ citations, and licensing.
 
 - Responsive layout with research, software, videos, biography, and contact sections.
 - Dedicated project pages for OpenHydroTwin, ASM1 surrogates, and earth-dam modeling.
-- Three featured homepage papers, a separate Research page with all seven selected
-  journal articles and topic filters, and a short News & Talks section.
-- A downloadable three-page selected public CV, without private application details.
+- Three featured homepage papers, a separate Research page with 12 English-language
+  journal articles, three conference contributions, topic filters, and News & Talks.
+- A downloadable four-page public CV, without private application details.
 - An Around the Web profile area, using direct links from the owner's YouTube
   channel, plus a first-impoundment video link on the homepage and dam project page.
 - Original SVG project illustrations and an interactive watershed visualization.
@@ -72,7 +72,7 @@ Open [http://127.0.0.1:4173](http://127.0.0.1:4173). You can also open
 | `assets/` | Profile photo, video thumbnails, favicon, and social-preview artwork |
 | `projects/` | Project narratives, contributions, illustrations, and original sources |
 | `projects.css` | Project-page layouts and illustration styling |
-| `research.html` | Seven selected journal papers, research themes, filters, and theory manual |
+| `research.html` | Journal archive, AGU/IWA/APG conference contributions, research themes, and theory manual |
 | `assets/behzad-shakouri-cv.pdf` | Downloadable selected public CV |
 | `scripts/build_public_cv.py` | Regenerates the CV from public website content |
 | `.nojekyll` | Publishes the static files without Jekyll processing |
@@ -141,17 +141,28 @@ The owner confirmed that the CV’s “Hajirchai” refers to Hajilarchay near
 Varzaghan, East Azerbaijan; the website uses that name. Project areas describe
 the owner's listed assignments, not necessarily the full irrigation networks.
 
-### Journal selection
+### Journal archive and conference contributions
 
-The research section features seven journal articles: six using their 2026
-citation years and the 2023 Computers and Geotechnics first-impoundment paper,
-verified against publisher and Crossref records on December 16, 2026.
+The Research page lists the owner's 12 English-language journal papers from
+the supplied academic CV, verified against publisher and Crossref records on
+December 16, 2026. The Persian-language journal paper is omitted at the owner's
+request. An additional 2019 metadata record not in that CV is also omitted as
+instructed by the owner. Submitted manuscripts are not presented as published work.
 The 2025 strings in the ASM1 and Ain Shams article DOIs do not replace the
 journal citation year. The associated Ain Shams corrigendum is linked beside
 the original article; it is not counted as an additional research paper.
 The 2023 paper is a full entry and appears in the dams and uncertainty filter.
 The coauthored 2025 OpenHydroQual theory manual is presented separately as a
 technical resource, not counted as a journal article.
+The cutoff-wall article uses its 2020 journal-volume year, not the 2019 online date.
+
+AGU26 is labeled as a poster/conference abstract; IWA 2022 and APG 2021 are
+conference papers. Their metadata draw on the owner's CV, the public AGU iPoster,
+the Yaşar institutional bibliography, and the author's public conference records.
+The AGU abstract title mentions Bayesian assimilation, while the demonstrated
+poster results use genetic-algorithm calibration; its summary preserves that
+distinction and identifies streaming Bayesian uncertainty estimation as future work.
+The public CV includes the same journal and conference record as the Research page.
 
 Title, authorship, journal, and date records:
 
@@ -162,4 +173,13 @@ Title, authorship, journal, and date records:
 - [Transient seepage and stability](https://doi.org/10.1016/j.asej.2025.103825) · [Corrigendum](https://doi.org/10.1016/j.asej.2025.103872)
 - [Rapid-drawdown scenarios](https://doi.org/10.1007/s42452-026-09633-7)
 - [Earth-dam first impoundment and soft computing](https://doi.org/10.1016/j.compgeo.2023.105814)
+- [Soil classification from seismic velocities](https://doi.org/10.1007/s12145-024-01435-y)
+- [Sluice-gate discharge and symbolic regression](https://doi.org/10.1007/s11356-023-27388-1)
+- [Plane-bed stream flow resistance](https://doi.org/10.1007/s12517-022-09691-2)
+- [Reservoir volume reduction](https://doi.org/10.1007/s12517-020-05772-2)
+- [Cutoff-wall penetration depth](https://doi.org/10.1007/s10706-019-01004-x)
 - [OpenHydroQual: Theory and Equations Manual (2025)](https://openhydroqual.com/wp-content/UsersManual/OpenHydroQual_User_s_Manual.pdf)
+- [AGU26 iPoster](https://agu26.ipostersessions.com/default.aspx?s=FD-11-93-4A-61-85-51-15-58-FA-E1-5A-8D-7A-A4-B5&guestview=true)
+- [IWA 2022 institutional bibliography](https://avesis.yasar.edu.tr/jafar.safari/yayinlar)
+- [IWA 2022 conference paper](https://www.researchgate.net/publication/373994303_First_Impoundment_Response_Analysis_of_an_Earth_Dam_using_Coupled_Numerical-Soft_Computing_technique)
+- [APG 2021 conference paper](https://www.researchgate.net/publication/371159330_On_the_Effect_of_Clay_Core_Shape_on_Dynamic_Response_of_Embankment_Dams)
