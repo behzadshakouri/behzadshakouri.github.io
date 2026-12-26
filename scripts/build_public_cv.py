@@ -113,7 +113,7 @@ for index, paper in enumerate(research.select('.publication')):
     correction = paper.find('a', string=lambda s: s and 'corrigendum' in s)
     if correction:
         blocks.append(para(link('Associated corrigendum', correction['href']), 'small'))
-    blocks.append(Spacer(1, 8))
+    blocks.append(Spacer(1, 4))
     story.append(KeepTogether(blocks))
 story.append(section('Conference contributions'))
 for card in research.select('.conference-card'):

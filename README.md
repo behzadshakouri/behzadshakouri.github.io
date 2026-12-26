@@ -39,7 +39,7 @@ citations, and licensing.
 
 - Responsive layout with research, software, videos, biography, and contact sections.
 - Dedicated project pages for OpenHydroTwin, ASM1 surrogates, and earth-dam modeling.
-- Three featured homepage papers, a separate Research page with 12 English-language
+- Three featured homepage papers, a separate Research page with 13 English-language
   journal articles, three conference contributions, topic filters, and News & Talks.
 - A downloadable four-page public CV, without private application details.
 - An Around the Web profile area, using direct links from the owner's YouTube
@@ -174,7 +174,7 @@ the owner's listed assignments, not necessarily the full irrigation networks.
 
 ### Journal archive and conference contributions
 
-The Research page lists the owner's 12 English-language journal papers from
+The Research page lists the owner's 13 English-language journal papers from
 the supplied academic CV, verified against publisher and Crossref records on
 December 16, 2026. The Persian-language journal paper is omitted at the owner's
 request. An additional 2019 metadata record not in that CV is also omitted as
@@ -182,6 +182,7 @@ instructed by the owner. Submitted manuscripts are not presented as published wo
 The 2025 strings in the ASM1 and Ain Shams article DOIs do not replace the
 journal citation year. The associated Ain Shams corrigendum is linked beside
 the original article; it is not counted as an additional research paper.
+The owner-supplied Infrastructures article is listed with its 2027 citation year and publisher-provided DOI, 10.3390/infrastructures0004731595. It appears once in the journal archive, not in a submitted/under-review list.
 The 2023 paper is a full entry and appears in the dams and uncertainty filter.
 The coauthored 2025 OpenHydroQual theory manual is presented separately as a
 technical resource, not counted as a journal article.
