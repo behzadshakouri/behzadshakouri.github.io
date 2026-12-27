@@ -141,7 +141,7 @@ software = [
     ('OpenHydroQual', 'Co-developer: model development and C++ solver export.', 'https://openhydroqual.com/'),
     ('OpenHydroTwin / OHTwin', 'Research workflows connecting stormwater models, observations, and data assimilation within a shared software effort.', 'https://github.com/ArashMassoudieh/OHTwin'),
     ('ASM1 neural-network surrogates', 'Feedforward and LSTM modeling; related Python search, training, and prediction scripts.', 'https://github.com/behzadshakouri/LSTM_py'),
-    ('MATLAB-FLAC2D runner', 'Reusable automation for static and factor-of-safety batches, FISH input preparation, and result archiving.', 'https://github.com/behzadshakouri/Dam_Model_FLAC2D_Runner'),
+    ('MATLAB-FLAC2D runner', 'Reusable automation for static, factor-of-safety, and dynamic seismic batches, including motion and scale configuration, FISH inputs, and result archiving.', 'https://github.com/behzadshakouri/Dam_Model_FLAC2D_Runner'),
 ]
 for title, detail, url in software:
     story.append(KeepTogether([para(link(title, url), 'item'), plain(detail)]))
